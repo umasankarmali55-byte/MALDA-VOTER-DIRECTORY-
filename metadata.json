@@ -1,0 +1,6 @@
+{
+  "name": "Malda Voter Directory",
+  "description": "Complete offline mobile PWA voter directory for Booth 96 (Wards 2, 3 & 4) with family grouping, search, offline member additions, CSV/Excel export, and A4 print.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
